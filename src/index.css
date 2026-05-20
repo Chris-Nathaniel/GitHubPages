@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-eco-50 text-slate-900 antialiased;
+}
+
+body::-webkit-scrollbar {
+  width: 10px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #e2f0e2;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: #4e9348;
+  border-radius: 9999px;
+}
